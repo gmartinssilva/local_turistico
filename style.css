@@ -31,11 +31,19 @@ h2 {
     margin-top: 2px;
 }
 
+h3 {
+    font-family: 'Opens Sans', sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #1B1B1B;
+    margin-top: 20px;
+}
+
 .description {
     margin-top: 40px;
 }
 
-img {
+main img {
     border-radius: 28px;
     width: 100%;    
 }
@@ -51,8 +59,7 @@ img {
     font-size: 16px;
     font-style: italic;
     color: #333333;
-    
-    width: 1120px;
+        
     line-height: 22px;
     text-align: center;
 }
@@ -64,6 +71,7 @@ img {
 .divisor {
     height: 1px;
     background-color: #d9d9d9;
+    margin-top: 40px;
 }
 
 .title-list {
@@ -77,8 +85,7 @@ img {
     font-size: 16px;
     font-style: normal;
     color: #333333;
-    
-    width: 1120px;
+        
     line-height: 22px;
     text-align: center;    
 }
@@ -96,10 +103,31 @@ img {
     object-fit: cover;
 }
 
-ul li::marker {
-    color: #333333;
+ul li {
+    color: #0C51A7;
 }
 
 .content-list .paragraph {
     text-align: start;
+}
+
+.text-color-accent-purple {
+    color: #591B98;
+}
+
+.text-color-accent-pink {
+    color: #E5245E;
+}
+
+.text-color-accent-orange {
+    color: #E95E10;
+}
+
+.paragraph.page {
+    margin-top: 40px;
+}
+
+footer {
+    margin: 65px auto 48px;
+    text-align: center;
 }
